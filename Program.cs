@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using TarefasAPI.Data;
+using TarefasAPI.Repositories;
+using TarefasAPI.Serices;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,7 +20,11 @@ if (stringDeConexao is null)
 builder.Services.AddDbContext<TarefasApiContext>(opt => opt.UseNpgsql(stringDeConexao));
 
 
+//Adicao dos repositorios para ID
+builder.Services.AddScoped<CategoriaRepository>();
 
+//Adicao dos services para ID
+builder.Services.AddScoped<CategoriaService>();
 
 var app = builder.Build();
 

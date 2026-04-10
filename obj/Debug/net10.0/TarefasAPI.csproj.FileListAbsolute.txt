@@ -177,3 +177,4 @@
 /home/lawliet/Área de trabalho/Projetos/TarefasAPI/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /home/lawliet/Área de trabalho/Projetos/TarefasAPI/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 /home/lawliet/Área de trabalho/Projetos/TarefasAPI/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Windows.Extensions.dll
+/home/lawliet/Área de trabalho/Projetos/TarefasAPI/obj/Debug/net10.0/TarefasAPI.sourcelink.json
